@@ -21,13 +21,19 @@ based on [Debian GNU/Linux](https://www.debian.org/).
   - Binary package re-use for as much as is possible.
   
   - Don't modify any source-level Debian package unless *REQUIRED* by
-    the FSDG or by the Debian project (e.g., for branding reasons).
-  
-- Publish [Diffoscope](https://diffoscope.org/)-style outputs of all
-  differences compared to Debian.
+    the FSDG (e.g., for freedom concerns) or *REQUIRED* by the Debian
+    project (e.g., for branding reasons).
 
-- All artifacts built from GitLab CI/CD pipelines, allowing modern
-  GitSecDevOps management of the binary supply-chain.
+- Publish a list of packages that are added, removed or modified
+  compared to Debian, with justification.
+
+- Publish [Diffoscope](https://diffoscope.org/)-style outputs of all
+  binary packages that are modified compared to Debian.
+
+- All artifacts built from GitLab CI/CD pipelines, inspired by the
+  [Salsa CI
+  pipeline](https://salsa.debian.org/salsa-ci-team/pipeline/), to
+  allow modern GitSecDevOps of the entire supply-chain.
 
 ## Container Images
 
@@ -36,7 +42,7 @@ Containers](https://gitlab.com/debdistutils/diffos/container) for
 variants and current status.  Simple usage:
 
 ```
-podman run -it --rm registry.gitlab.com/debdistutils/diffos/container:trixie-slim
+podman run -it --rm registry.gitlab.com/debdistutils/diffos/container:trixie
 ```
 
 ## Licensing
