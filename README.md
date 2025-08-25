@@ -1,13 +1,13 @@
-# Diffos - Debian Increment For Freedom Operating System
+# DiffOS
 
-Diffos is a GNU/Linux distribution aspiring to the meet the [Free
+DiffOS is a GNU/Linux distribution aspiring to the meet the [Free
 System Distribution Guidelines (GNU
 FSDG)](https://www.gnu.org/distros/free-system-distribution-guidelines.html),
 based on [Debian GNU/Linux](https://www.debian.org/).
 
 ## Goals
 
-- Meet the [GNU
+- Aspire to the goals of [GNU
   FSDG](https://www.gnu.org/distros/free-system-distribution-guidelines.html)
   and become a recognized [Free GNU/Linux
   distribution](https://www.gnu.org/distros/free-distros.html).
@@ -15,6 +15,10 @@ based on [Debian GNU/Linux](https://www.debian.org/).
 - Support for all architectures supported by Debian.
 
 - Provide Container, Cloud, LiveCD and installer images.
+
+- Provide standalone hosting of the package repository.
+
+- Provide documentation and issue tracker.
 
 - Keep changes to a minimal, in particular:
 
@@ -39,11 +43,16 @@ based on [Debian GNU/Linux](https://www.debian.org/).
 
 See [Diffos
 Containers](https://gitlab.com/debdistutils/diffos/container) for
-variants and current status.  Simple usage:
+variants and current status.  Simple usage for amd64 and arm64:
 
 ```
 podman run -it --rm registry.gitlab.com/debdistutils/diffos/container:trixie
 ```
+
+## Naming
+
+DiffOS Is For Freedom!  Debian Incremented For Freedom Operating
+System!  Pick your choice.
 
 ## Licensing
 
