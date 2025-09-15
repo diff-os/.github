@@ -41,7 +41,7 @@ based on [Debian GNU/Linux](https://www.debian.org/).
 
 ## Container Images
 
-See [Diffos
+See [DiffOS
 Containers](https://gitlab.com/debdistutils/diffos/container) for
 variants and current status.  Simple usage for amd64 and arm64:
 
@@ -49,10 +49,29 @@ variants and current status.  Simple usage for amd64 and arm64:
 podman run -it --rm registry.gitlab.com/debdistutils/diffos/container:trixie
 ```
 
+## Cloud Images
+
+The [DiffOS Cloud
+Images](https://gitlab.com/debdistutils/diffos/cloud-images) project
+create the cloud images.  See the [package
+registry](https://gitlab.com/debdistutils/diffos/cloud-images/-/packages)
+for release images, which includes the following variants:
+
+- diffos-13-generic-amd64.qcow2
+- diffos-13-generic-arm64.qcow2
+- diffos-13-generic-ppc64el.qcow2
+- diffos-13-generic-riscv64.qcow2
+- diffos-12-generic-amd64.qcow2
+- diffos-12-generic-arm64.qcow2
+- diffos-12-generic-ppc64el.qcow2
+
 ## Naming
 
-DiffOS Is For Freedom!  Debian Incremented For Freedom Operating
-System!  Pick your choice.
+DiffOS Is For Freedom!
+
+Debian Incremented For Freedom Operating System!
+
+Pick your choice.
 
 ## Licensing
 
