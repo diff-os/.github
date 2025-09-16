@@ -23,7 +23,7 @@ DiffOS is the Debian Increment For Freedom Operating System.
 
 - Support for all architectures supported by Debian.
 
-- Provide Container, Cloud, LiveCD and installer images.
+- Provide Containers, Cloud Images, LiveCD and installer ISOs.
 
 - Provide standalone hosting of the package repository.
 
@@ -76,9 +76,9 @@ and trixie exists for amd64, arm64, ppc64el and riscv64, including
 `*-slim` variants.
 
 DiffOS [cloud
-images](https://gitlab.com/debdistutils/diffos/cloud-images) for
+images](https://gitlab.com/debdistutils/diffos/cloud) for
 bookworm and trixie exists for amd64, arm64, ppc64el and riscv64
-flavor, for the "generic" variant.
+flavor, for the `generic` variant.
 
 Packages for DiffOS are developed using one project per package
 approach, and are available under the [packages/
@@ -92,7 +92,7 @@ repository](https://gitlab.com/debdistutils/diffos/repository).
 The scripts to merge Debian archive with DiffOS packages and publish
 the DiffOS archive are WIP.
 
-LiveCD and installation images are WIP.
+LiveCD and installation ISOs are WIP.
 
 Lists of differences and diffoscope comparisons of artifacts are WIP.
 
@@ -113,9 +113,9 @@ podman run -it --rm registry.gitlab.com/debdistutils/diffos/container:trixie
 ## Cloud Images
 
 The [DiffOS Cloud
-Images](https://gitlab.com/debdistutils/diffos/cloud-images) project
+Images](https://gitlab.com/debdistutils/diffos/cloud) project
 create the cloud images.  See the [package
-registry](https://gitlab.com/debdistutils/diffos/cloud-images/-/packages)
+registry](https://gitlab.com/debdistutils/diffos/cloud/-/packages)
 for release images, which includes the following variants:
 
 - diffos-13-generic-amd64.qcow2
