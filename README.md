@@ -100,11 +100,11 @@ A Forgejo codeberg.com instance is planned but no work started.
 
 ## Container Images
 
-See [DiffOS
-Containers](https://gitlab.com/debdistutils/diffos/container) for
-variants and current status.
+See [DiffOS Container
+Images](https://gitlab.com/debdistutils/diffos/container) for variants
+and current status.
 
-Simple usage for amd64 and arm64:
+Example usage for amd64, arm64, ppc64el and riscv64:
 
 ```
 podman run -it --rm registry.gitlab.com/debdistutils/diffos/container:trixie
