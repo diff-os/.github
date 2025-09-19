@@ -10,6 +10,8 @@ tl;dr:
 podman run -it registry.gitlab.com/debdistutils/diffos/container:trixie
 ```
 
+[[_TOC_]]
+
 ## Manifest
 
 DiffOS is the Debian Increment For Freedom Operating System.
@@ -58,45 +60,46 @@ DiffOS is the Debian Increment For Freedom Operating System.
 
 ## Current Status
 
-The package archives for DiffOS bookworm and trixie are considered
-stable.  They are published at https://deb.diffos.org/diffos/ and
+The package archives for DiffOS bookworm/trixie are considered stable.
+They are published at https://deb.diffos.org/diffos/ and
 http://security.diffos.org/diffos-security/ following the same naming
-pattern as Debian.
-
-Instead of `bookworm`, `trixie`, or `trixie-security` DiffOS uses the
-suites `diffos-bookworm`, `diffos-trixie`, and
-`diffos-trixie-security` and so on.  Only the `main` component is
-available.  The `InRelease` file for Diffos trixie is published at
+pattern as Debian.  Instead of `bookworm`, `trixie`, or
+`trixie-security` DiffOS uses the suites `diffos-bookworm`,
+`diffos-trixie`, and `diffos-trixie-security` and so on.  Only the
+`main` component is available.  The `InRelease` file for Diffos trixie
+is published at
 https://deb.diffos.org/diffos/dists/diffos-trixie/InRelease for
 example.
 
-DiffOS [container
-images](https://gitlab.com/debdistutils/diffos/container) of bookworm
-and trixie exists for amd64, arm64, ppc64el and riscv64, including
-`*-slim` variants.
+The [DiffOS
+pkgmaster](https://gitlab.com/debdistutils/diffos/pkgmaster) project
+holds the package archive, including scripts to merge packages from
+Debian.
 
-DiffOS [cloud
-images](https://gitlab.com/debdistutils/diffos/cloud) for
-bookworm and trixie exists for amd64, arm64, ppc64el and riscv64
+DiffOS [containers](https://gitlab.com/debdistutils/diffos/container)
+of bookworm and trixie exists for amd64, arm64, ppc64el and riscv64,
+including `*-slim` variants.
+
+DiffOS [cloud images](https://gitlab.com/debdistutils/diffos/cloud)
+for bookworm and trixie exists for amd64, arm64, ppc64el and riscv64
 flavor, for the `generic` variant.
 
-Packages for DiffOS are developed using one project per package
-approach, and are available under the [packages/
+Packages for DiffOS are developed using one project per package,
+available under the [packages/
 sub-group](https://gitlab.com/debdistutils/diffos/packages).  Each
-package has a CI/CD pipeline building binaries.
-
-The archive of all DiffOS-specific packages are prepared in a separate
-project as [DiffOS
-repository](https://gitlab.com/debdistutils/diffos/repository).
-
-The scripts to merge Debian archive with DiffOS packages and publish
-the DiffOS archive are WIP.
+package has a CI/CD pipeline building binaries.  Resulting binaries
+are merged manually into
+[pkgmaster](https://gitlab.com/debdistutils/diffos/pkgmaster).
 
 LiveCD and installation ISOs are WIP.
 
-Lists of differences and diffoscope comparisons of artifacts are WIP.
+Lists of differences and diffoscope comparisons of artifacts are
+planned.
 
-A Forgejo codeberg.com instance is planned but no work started.
+Automating repository import, merge and generation in CI/CD is
+planned, currently this is performaned manually.
+
+A Forgejo codeberg.com variant is planned as a long-term goal.
 
 ## Container Images
 
@@ -107,8 +110,41 @@ and current status.
 Example usage for amd64, arm64, ppc64el and riscv64:
 
 ```
-podman run -it --rm registry.gitlab.com/debdistutils/diffos/container:trixie
+podman run -it registry.gitlab.com/debdistutils/diffos/container:trixie
 ```
+
+Multi-arch (amd64, arm64, ppc64el, riscv64 trixie-only) variants:
+
+| Container URL                                                           |
+| ----------------------------------------------------------------------- |
+| registry.gitlab.com/debdistutils/diffos/container:trixie                |
+| registry.gitlab.com/debdistutils/diffos/container:trixie-slim           |
+| registry.gitlab.com/debdistutils/diffos/container:bookworm              |
+| registry.gitlab.com/debdistutils/diffos/container:bookworm-slim         |
+
+Arch-specific non-slim variants:
+
+| Container URL                                                           |
+| ----------------------------------------------------------------------- |
+| registry.gitlab.com/debdistutils/diffos/container:trixie-amd64          |
+| registry.gitlab.com/debdistutils/diffos/container:trixie-arm64          |
+| registry.gitlab.com/debdistutils/diffos/container:trixie-riscv64        |
+| registry.gitlab.com/debdistutils/diffos/container:trixie-ppc64el        |
+| registry.gitlab.com/debdistutils/diffos/container:bookworm-amd64        |
+| registry.gitlab.com/debdistutils/diffos/container:bookworm-arm64        |
+| registry.gitlab.com/debdistutils/diffos/container:bookworm-ppc64el      |
+
+Arch-specific slim variants:
+
+| Container URL                                                           |
+| ----------------------------------------------------------------------- |
+| registry.gitlab.com/debdistutils/diffos/container:trixie-slim-amd64     |
+| registry.gitlab.com/debdistutils/diffos/container:trixie-slim-arm64     |
+| registry.gitlab.com/debdistutils/diffos/container:trixie-slim-riscv64   |
+| registry.gitlab.com/debdistutils/diffos/container:trixie-slim-ppc64el   |
+| registry.gitlab.com/debdistutils/diffos/container:bookworm-slim-amd64   |
+| registry.gitlab.com/debdistutils/diffos/container:bookworm-slim-arm64   |
+| registry.gitlab.com/debdistutils/diffos/container:bookworm-slim-ppc64el |
 
 ## Cloud Images
 
@@ -126,7 +162,25 @@ for release images, which includes the following variants:
 - diffos-12-generic-arm64.qcow2
 - diffos-12-generic-ppc64el.qcow2
 
+## Support and Bug Reports
+
+Issues can be filed in the [DiffOS issue
+tracker](https://gitlab.com/groups/debdistutils/diffos/-/issues).
+
+If you are aware that your issue is related to a specific component,
+please file the issue with the relevant issue tracker.
+
 ## Licensing
+
+Packages distributed via DiffOS are licensed under various licenses,
+but are all believe to be [free
+software](https://www.gnu.org/philosophy/free-sw.html) and follow the
+[FSDG
+guidelines](https://www.gnu.org/distros/free-system-distribution-guidelines.html).
+
+On an installed DiffOS system, licensing information are available as
+`/usr/share/doc/PKG/copyright` replacing PKG with the relevant package
+you are interested in.
 
 Any file in this project is free software: you can redistribute it
 and/or modify it under the terms of the GNU Affero General Public
