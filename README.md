@@ -91,10 +91,14 @@ package has a CI/CD pipeline building binaries.  Resulting binaries
 are merged manually into
 [pkgmaster](https://gitlab.com/debdistutils/diffos/pkgmaster).
 
+Lists of [differences between Debian and
+DiffOS](https://debdistutils.gitlab.io/debdistdiff/diffos-vs-debian/)
+are continously monitored and summarized by
+[debdistdiff](https://gitlab.com/debdistutils/debdistdiff).
+
 LiveCD and installation ISOs are WIP.
 
-Lists of differences and diffoscope comparisons of artifacts are
-planned.
+Diffoscope comparisons of artifacts are planned.
 
 Automating repository import, merge and generation in CI/CD is
 planned, currently this is performaned manually.
