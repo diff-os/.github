@@ -60,14 +60,15 @@ DiffOS is the Debian Increment For Freedom Operating System.
 
 ## Current Status
 
-The package archives for DiffOS bookworm/trixie are considered stable.
-They are published at https://deb.diffos.org/diffos/ and
+The package archives for DiffOS are considered stable.  Currently we
+support trixie, bookworm and bullseye.  Archives are published at
+https://deb.diffos.org/diffos/ and
 http://security.diffos.org/diffos-security/ following the same naming
 pattern as Debian.  Instead of `bookworm`, `trixie`, or
-`trixie-security` DiffOS uses the suites `diffos-bookworm`,
+`trixie-security`, DiffOS uses the suites `diffos-bookworm`,
 `diffos-trixie`, and `diffos-trixie-security` and so on.  Only the
-`main` component is available.  The `InRelease` file for Diffos trixie
-is published at
+`main` component is available.  For example, the `InRelease` file for
+Diffos trixie is published at
 https://deb.diffos.org/diffos/dists/diffos-trixie/InRelease for
 example.
 
@@ -77,11 +78,11 @@ holds the package archive, including scripts to merge packages from
 Debian.
 
 DiffOS [containers](https://gitlab.com/debdistutils/diffos/container)
-of bookworm and trixie exists for amd64, arm64, ppc64el and riscv64,
-including `*-slim` variants.
+exists for (applicable) combinations of trixie, bookworm and bullseye
+for amd64, arm64, ppc64el and riscv64, including `*-slim` variants.
 
 DiffOS [cloud images](https://gitlab.com/debdistutils/diffos/cloud)
-for bookworm and trixie exists for amd64, arm64, ppc64el and riscv64
+exists for bookworm and trixie exists for amd64, arm64, ppc64el and riscv64
 flavor, for the `generic` variant.
 
 Packages for DiffOS are developed using one project per package,
@@ -117,7 +118,9 @@ Example usage for amd64, arm64, ppc64el and riscv64:
 podman run -it registry.gitlab.com/debdistutils/diffos/container:trixie
 ```
 
-Multi-arch (amd64, arm64, ppc64el, riscv64 trixie-only) variants:
+
+Multi-arch (amd64, arm64, trixie/bookworm ppc64el, trixie riscv64)
+variants:
 
 | Container URL                                                           |
 | ----------------------------------------------------------------------- |
@@ -125,6 +128,8 @@ Multi-arch (amd64, arm64, ppc64el, riscv64 trixie-only) variants:
 | registry.gitlab.com/debdistutils/diffos/container:trixie-slim           |
 | registry.gitlab.com/debdistutils/diffos/container:bookworm              |
 | registry.gitlab.com/debdistutils/diffos/container:bookworm-slim         |
+| registry.gitlab.com/debdistutils/diffos/container:bullseye              |
+| registry.gitlab.com/debdistutils/diffos/container:bullseye-slim         |
 
 Arch-specific non-slim variants:
 
@@ -137,6 +142,8 @@ Arch-specific non-slim variants:
 | registry.gitlab.com/debdistutils/diffos/container:bookworm-amd64        |
 | registry.gitlab.com/debdistutils/diffos/container:bookworm-arm64        |
 | registry.gitlab.com/debdistutils/diffos/container:bookworm-ppc64el      |
+| registry.gitlab.com/debdistutils/diffos/container:bullseye-amd64        |
+| registry.gitlab.com/debdistutils/diffos/container:bullseye-arm64        |
 
 Arch-specific slim variants:
 
@@ -149,6 +156,8 @@ Arch-specific slim variants:
 | registry.gitlab.com/debdistutils/diffos/container:bookworm-slim-amd64   |
 | registry.gitlab.com/debdistutils/diffos/container:bookworm-slim-arm64   |
 | registry.gitlab.com/debdistutils/diffos/container:bookworm-slim-ppc64el |
+| registry.gitlab.com/debdistutils/diffos/container:bullseye-slim-amd64   |
+| registry.gitlab.com/debdistutils/diffos/container:bullseye-slim-arm64   |
 
 ## Cloud Images
 
