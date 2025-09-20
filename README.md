@@ -162,10 +162,10 @@ Arch-specific slim variants:
 ## Cloud Images
 
 The [DiffOS Cloud
-Images](https://gitlab.com/debdistutils/diffos/cloud) project
-create the cloud images.  See the [package
-registry](https://gitlab.com/debdistutils/diffos/cloud/-/packages)
-for release images, which includes the following variants:
+Images](https://gitlab.com/debdistutils/diffos/cloud) project create
+and publish the cloud images.  See the [package
+registry](https://gitlab.com/debdistutils/diffos/cloud/-/packages) to
+download release images, which includes the following variants:
 
 - diffos-13-generic-amd64.qcow2
 - diffos-13-generic-arm64.qcow2
@@ -174,6 +174,8 @@ for release images, which includes the following variants:
 - diffos-12-generic-amd64.qcow2
 - diffos-12-generic-arm64.qcow2
 - diffos-12-generic-ppc64el.qcow2
+- diffos-11-generic-amd64.qcow2
+- diffos-11-generic-arm64.qcow2
 
 ## Support and Bug Reports
 
