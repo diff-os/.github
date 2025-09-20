@@ -53,6 +53,12 @@ DiffOS is the Debian Increment For Freedom Operating System.
   extended to cover the package repository and installation images as
   well, to allow modern GitSecDevOps of the entire supply-chain.
 
+- Use inspiration from other Debian-derived FSDG distributions
+  [Trisquel GNU/Linux](https://trisquel.info/) and
+  [PureOS](https://pureos.net/), and broader with [GNU
+  Guix](https://guix.gnu.org/) especially on how to approach existing
+  freedom concerns in packages.
+
 - Git Forge agnostic.  While currently hosted on GitLab.com, scripts
   and configuration are (or will be) designed to allow setup on
   self-hosted GitLab instance, [Codeberg.org](https://codeberg.org/)
@@ -100,6 +106,10 @@ are continously monitored and summarized by
 LiveCD and installation ISOs are WIP.
 
 Diffoscope comparisons of artifacts are planned.
+
+Reviewing packages for branding and freedom concerns is likely to be a
+perpetual ongoing task.  Inspiration and co-operation with Trisquel
+and PureOS will help here.
 
 Automating repository import, merge and generation in CI/CD is
 planned, currently this is performaned manually.
