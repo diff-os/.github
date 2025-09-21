@@ -78,10 +78,9 @@ Diffos trixie is published at
 https://deb.diffos.org/diffos/dists/diffos-trixie/InRelease for
 example.
 
-The [DiffOS
-pkgmaster](https://gitlab.com/debdistutils/diffos/pkgmaster) project
-holds the package archive, including scripts to merge packages from
-Debian.
+The [DiffOS archive](https://gitlab.com/debdistutils/diffos/archive)
+project holds the package archive, including scripts to merge packages
+from Debian.
 
 DiffOS [containers](https://gitlab.com/debdistutils/diffos/container)
 exists for (applicable) combinations of trixie, bookworm and bullseye
@@ -95,8 +94,8 @@ Packages for DiffOS are developed using one project per package,
 available under the [packages/
 sub-group](https://gitlab.com/debdistutils/diffos/packages).  Each
 package has a CI/CD pipeline building binaries.  Resulting binaries
-are merged manually into
-[pkgmaster](https://gitlab.com/debdistutils/diffos/pkgmaster).
+are merged manually into the
+[archive](https://gitlab.com/debdistutils/diffos/archive).
 
 Lists of [differences between Debian and
 DiffOS](https://debdistutils.gitlab.io/debdistdiff/diffos-vs-debian/)
