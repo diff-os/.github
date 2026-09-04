@@ -4,6 +4,6 @@
 pages:
   image: registry.gitlab.com/debdistutils/diffos/container:trixie-slim
   before_script:
-  - apt-get install --update --no-install-recommends -y wget ca-certificates imagemagick pandoc
+  - apt-get install --update --no-install-recommends -y wget ca-certificates make imagemagick pandoc
   script:
   - ./pages.sh
