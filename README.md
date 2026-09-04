@@ -69,6 +69,10 @@ DiffOS is the Debian Increment For Freedom Operating System.
 
 ## Current Status
 
+The [DiffOS archive](https://gitlab.com/debdistutils/diffos/archive)
+project holds the package archive, including scripts to merge packages
+from Debian.
+
 The package archives for DiffOS are considered stable.  Currently we
 support trixie, bookworm and bullseye.  Archives are published at
 https://deb.diffos.org/diffos/ and
@@ -80,10 +84,6 @@ pattern as Debian.  Instead of `bookworm`, `trixie`, or
 Diffos trixie is published at
 https://deb.diffos.org/diffos/dists/diffos-trixie/InRelease for
 example.
-
-The [DiffOS archive](https://gitlab.com/debdistutils/diffos/archive)
-project holds the package archive, including scripts to merge packages
-from Debian.
 
 DiffOS [containers](https://gitlab.com/debdistutils/diffos/container)
 exists for (applicable) combinations of trixie, bookworm and bullseye
