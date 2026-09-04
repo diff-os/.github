@@ -64,6 +64,9 @@ DiffOS is the Debian Increment For Freedom Operating System.
   self-hosted GitLab instance, [Codeberg.org](https://codeberg.org/)
   or self-hosted [Forgejo](https://forgejo.org/).
 
+- Maintained by Humans - [THE HUMAN MANIFESTO FOR THE AGE OF
+  ARTIFICIAL INTELLIGENCE](https://thehumanmanifesto.org/).
+
 ## Current Status
 
 The package archives for DiffOS are considered stable.  Currently we
@@ -114,6 +117,9 @@ Automating repository import, merge and generation in CI/CD is
 planned, currently this is performaned manually.
 
 A Forgejo codeberg.com variant is planned as a long-term goal.
+
+The main [www.diffos.org](https://www.diffos.org/) website public
+since 2026-09-04.
 
 ## Container Images
 
