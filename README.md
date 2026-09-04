@@ -75,15 +75,15 @@ from Debian.
 
 The package archives for DiffOS are considered stable.  Currently we
 support trixie, bookworm and bullseye.  Archives are published at
-https://deb.diffos.org/diffos/ and
-http://security.diffos.org/diffos-security/ following the same naming
-pattern as Debian.  Instead of `bookworm`, `trixie`, or
-`trixie-security`, DiffOS uses the suites `diffos-bookworm`,
-`diffos-trixie`, and `diffos-trixie-security` and so on.  Only the
-`main` component is available.  For example, the `InRelease` file for
-Diffos trixie is published at
-https://deb.diffos.org/diffos/dists/diffos-trixie/InRelease for
-example.
+[https://deb.diffos.org/diffos/](https://deb.diffos.org/diffos/) and
+[http://security.diffos.org/diffos-security/](http://security.diffos.org/diffos-security/)
+following the same naming pattern as Debian.  Instead of `bookworm`,
+`trixie`, or `trixie-security`, DiffOS uses the suites
+`diffos-bookworm`, `diffos-trixie`, and `diffos-trixie-security` and
+so on.  Only the `main` component is available.  For example, the
+`InRelease` file for Diffos trixie is published at
+[https://deb.diffos.org/diffos/dists/diffos-trixie/InRelease](https://deb.diffos.org/diffos/dists/diffos-trixie/InRelease)
+for example.
 
 DiffOS [containers](https://gitlab.com/debdistutils/diffos/container)
 exists for (applicable) combinations of trixie, bookworm and bullseye
@@ -220,4 +220,5 @@ License as published by the Free Software Foundation, either version 3
 of the License, or (at your option) any later version.
 
 See the file [COPYING](COPYING) or
-[https://www.gnu.org/licenses/agpl-3.0.en.html] for license text.
+[https://www.gnu.org/licenses/agpl-3.0.en.html][https://www.gnu.org/licenses/agpl-3.0.en.html)
+for license text.
