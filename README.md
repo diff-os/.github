@@ -93,6 +93,10 @@ DiffOS [cloud images](https://gitlab.com/debdistutils/diffos/cloud)
 exists for bookworm and trixie exists for amd64, arm64, ppc64el and riscv64
 flavor, for the `generic` variant.
 
+[Installation and Live
+images](https://gitlab.com/debdistutils/diffos/live) are work in
+progress with weekly ISO builds.
+
 Packages for DiffOS are developed using one project per package,
 available under the [packages/
 sub-group](https://gitlab.com/debdistutils/diffos/packages).  Each
@@ -104,8 +108,6 @@ Lists of [differences between Debian and
 DiffOS](https://debdistutils.gitlab.io/debdistdiff/diffos-vs-debian/)
 are continously monitored and summarized by
 [debdistdiff](https://gitlab.com/debdistutils/debdistdiff).
-
-LiveCD and installation ISOs are WIP.
 
 Diffoscope comparisons of artifacts are planned.
 
