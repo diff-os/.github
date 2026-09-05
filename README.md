@@ -220,5 +220,5 @@ License as published by the Free Software Foundation, either version 3
 of the License, or (at your option) any later version.
 
 See the file [COPYING](COPYING) or
-[https://www.gnu.org/licenses/agpl-3.0.en.html][https://www.gnu.org/licenses/agpl-3.0.en.html)
+[https://www.gnu.org/licenses/agpl-3.0.en.html](https://www.gnu.org/licenses/agpl-3.0.en.html)
 for license text.
