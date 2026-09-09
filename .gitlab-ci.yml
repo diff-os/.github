@@ -7,3 +7,4 @@ pages:
   - apt-get install --update --no-install-recommends -y wget ca-certificates make imagemagick pandoc
   script:
   - ./pages.sh
+  - mv -v out public

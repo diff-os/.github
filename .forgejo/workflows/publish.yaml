@@ -1,0 +1,22 @@
+# Copyright (C) 2026 Simon Josefsson
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+name: Publish
+on:
+  push:
+    branches: [main]
+jobs:
+  publish:
+    runs-on: codeberg-tiny
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          apt-get install --update --no-install-recommends -y wget ca-certificates make imagemagick pandoc
+          ./pages.sh
+          mv -v out _site
+      - uses: https://codeberg.org/git-pages/action@v2
+        with:
+          site: https://www.diffos.org/
+          server: codeberg.page
+          token: ${{ forge.token }}
+          source: _site/
