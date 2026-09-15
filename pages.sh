@@ -5,7 +5,7 @@
 
 set -e
 
-mkdir -pv out
+mkdir -pv out out/logo
 
 wget -nv -Oeasy_template.html "https://raw.githubusercontent.com/ryangrose/easy-pandoc-templates/80d5aa611ceaee12cd55ac344a1e19cfb7781d14/html/easy_template.html"
 echo "350cdef6d6bb0dda0cbbb7ece6c5b9f9baba3427a782cacf3499cfdf18482075  easy_template.html" | tee /dev/stderr | sha256sum -c
@@ -13,7 +13,7 @@ echo "350cdef6d6bb0dda0cbbb7ece6c5b9f9baba3427a782cacf3499cfdf18482075  easy_tem
 cp -v COPYING out/
 
 make -C logo
-mv -v logo/*.png out/
+cp -v logo/* out/logo/
 
 sed 's/\[\[_TOC_\]\]//' < README.md > out/index.md
 
