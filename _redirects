@@ -1,0 +1,2 @@
+# https://docs.codeberg.org/codeberg-pages/advanced-usage/#redirects
+/live/*  https://gitlab.com/api/v4/projects/74605792/packages/generic/live/:splat  302
