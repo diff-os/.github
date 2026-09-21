@@ -4,7 +4,7 @@
 pages:
   image: registry.gitlab.com/debdistutils/diffos/container:trixie-slim
   before_script:
-  - apt-get install --update --no-install-recommends -y wget ca-certificates make imagemagick pandoc
+  - apt-get install --update --no-install-recommends -y wget ca-certificates make imagemagick pandoc librsvg2-bin
   script:
   - ./pages.sh
   - mv -v out public
