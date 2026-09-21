@@ -5,11 +5,6 @@ System Distribution Guidelines (GNU
 FSDG)](https://www.gnu.org/distros/free-system-distribution-guidelines.html),
 based on [Debian GNU/Linux](https://www.debian.org/).
 
-tl;dr:
-```
-podman run -it registry.gitlab.com/debdistutils/diffos/container:trixie
-```
-
 [[_TOC_]]
 
 ## Manifest
@@ -59,43 +54,42 @@ DiffOS is the Debian Increment For Freedom Operating System.
   Guix](https://guix.gnu.org/) especially on how to approach existing
   freedom concerns in packages.
 
-- Git Forge agnostic.  While currently hosted on GitLab.com, scripts
-  and configuration are (or will be) designed to allow setup on
-  self-hosted GitLab instance, [Codeberg.org](https://codeberg.org/)
-  or self-hosted [Forgejo](https://forgejo.org/).
+- Git Forge agnostic.  Current dual-hosting on GitLab.com and
+  Codeberg.org.  Scripts and configuration are (or will be) designed
+  to allow setup on self-hosted GitLab instance,
+  [Codeberg.org](https://codeberg.org/) or self-hosted
+  [Forgejo](https://forgejo.org/).
 
-- Maintained by Humans - [THE HUMAN MANIFESTO FOR THE AGE OF
-  ARTIFICIAL INTELLIGENCE](https://thehumanmanifesto.org/).
+- Maintained by Humans with no AI/LLM contributions - inspired by [THE
+  HUMAN MANIFESTO FOR THE AGE OF ARTIFICIAL
+  INTELLIGENCE](https://thehumanmanifesto.org/).
 
 ## Current Status
 
 The [DiffOS archive](https://gitlab.com/debdistutils/diffos/archive)
 project holds the package archive, including scripts to merge packages
-from Debian.
-
-The package archives for DiffOS are considered stable.  Currently we
-support trixie, bookworm and bullseye.  Archives are published at
+from Debian, and is considered stable.  Currently we support trixie,
+bookworm and bullseye.  Archives are published at
 [https://deb.diffos.org/diffos/](https://deb.diffos.org/diffos/) and
 [http://security.diffos.org/diffos-security/](http://security.diffos.org/diffos-security/)
 following the same naming pattern as Debian.  Instead of `bookworm`,
 `trixie`, or `trixie-security`, DiffOS uses the suites
 `diffos-bookworm`, `diffos-trixie`, and `diffos-trixie-security` and
 so on.  Only the `main` component is available.  For example, the
-`InRelease` file for Diffos trixie is published at
+`InRelease` file for DiffOS trixie is published at
 [https://deb.diffos.org/diffos/dists/diffos-trixie/InRelease](https://deb.diffos.org/diffos/dists/diffos-trixie/InRelease)
 for example.
 
-DiffOS [containers](https://gitlab.com/debdistutils/diffos/container)
-exists for (applicable) combinations of trixie, bookworm and bullseye
-for amd64, arm64, ppc64el and riscv64, including `*-slim` variants.
+DiffOS [containers](https://codeberg.org/DiffOS/container) exists for
+(applicable) combinations of trixie, bookworm and bullseye for amd64,
+arm64, ppc64el and riscv64, including `*-slim` variants.
 
-DiffOS [cloud images](https://gitlab.com/debdistutils/diffos/cloud)
-exists for bookworm and trixie exists for amd64, arm64, ppc64el and riscv64
+DiffOS [cloud images](https://codeberg.org/DiffOS/cloud) exists for
+bookworm and trixie exists for amd64, arm64, ppc64el and riscv64
 flavor, for the `generic` variant.
 
-[Installation and Live
-images](https://gitlab.com/debdistutils/diffos/live) are work in
-progress with weekly ISO builds.
+DiffOS [live images](https://codeberg.org/DiffOS/cloud) exists for
+trixie and the amd64, arm64, ppc64el and riscv64 architectures.
 
 Packages for DiffOS are developed using one project per package,
 available under the [packages/
@@ -112,32 +106,97 @@ are continously monitored and summarized by
 Diffoscope comparisons of artifacts are planned.
 
 Reviewing packages for branding and freedom concerns is likely to be a
-perpetual ongoing task.  Inspiration and co-operation with Trisquel
-and PureOS will help here.
+perpetual task.  Inspiration and co-operation with
+[Trisquel](https://trisquel.info/), [Genuen](https://www.genuen.org/),
+[PureOS](https://pureos.net/), [Guix](https://guix.gnu.org/) and other
+libre distributions will help here.
 
 Automating repository import, merge and generation in CI/CD is
 planned, currently this is performaned manually.
 
-A Forgejo codeberg.com variant is planned as a long-term goal.
+Migrating runners, package and container registry to Forgejo
+codeberg.com variant is planned.
 
-The main [www.diffos.org](https://www.diffos.org/) website public
-since 2026-09-04.
+The main [www.diffos.org](https://www.diffos.org/) website has been
+public since 2026-09-04.
+
+## Live Images
+
+The [DiffOS Live](https://codeberg.org/DiffOS/live) images allows you
+to run and install DiffOS on physical (or virtual) machines.
+
+Release images are published on the [DiffOS Live GitLab
+Releases](https://gitlab.com/debdistutils/diffos/live/-/releases)
+page, with quick links in the following table.
+
+| Live Image Filename | Checksum |
+| ------------------- | -------- |
+| [diffos-13.7.0-amd64-cinnamon.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-cinnamon.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-cinnamon.iso.SHA256SUM) |
+| [diffos-13.7.0-amd64-gnome.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-gnome.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-gnome.iso.SHA256SUM) |
+| [diffos-13.7.0-amd64-kde.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-kde.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-kde.iso.SHA256SUM) |
+| [diffos-13.7.0-amd64-lxde.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-lxde.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-lxde.iso.SHA256SUM) |
+| [diffos-13.7.0-amd64-lxqt.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-lxqt.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-lxqt.iso.SHA256SUM) |
+| [diffos-13.7.0-amd64-mate.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-mate.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-mate.iso.SHA256SUM) |
+| [diffos-13.7.0-amd64-xfce.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-xfce.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-xfce.iso.SHA256SUM) |
+| [diffos-13.7.0-amd64-slim.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-slim.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-slim.iso.SHA256SUM) |
+| [diffos-13.7.0-amd64-standard.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-standard.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-standard.iso.SHA256SUM) |
+| [diffos-13.7.0-arm64-cinnamon.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-cinnamon.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-cinnamon.iso.SHA256SUM) |
+| [diffos-13.7.0-arm64-gnome.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-gnome.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-gnome.iso.SHA256SUM) |
+| [diffos-13.7.0-arm64-kde.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-kde.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-kde.iso.SHA256SUM) |
+| [diffos-13.7.0-arm64-lxde.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-lxde.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-lxde.iso.SHA256SUM) |
+| [diffos-13.7.0-arm64-lxqt.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-lxqt.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-lxqt.iso.SHA256SUM) |
+| [diffos-13.7.0-arm64-mate.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-mate.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-mate.iso.SHA256SUM) |
+| [diffos-13.7.0-arm64-xfce.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-xfce.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-xfce.iso.SHA256SUM) |
+| [diffos-13.7.0-arm64-slim.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-slim.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-slim.iso.SHA256SUM) |
+| [diffos-13.7.0-arm64-standard.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-standard.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-arm64-standard.iso.SHA256SUM) |
+| [diffos-13.7.0-ppc64el-gnome.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-ppc64el-gnome.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-ppc64el-gnome.iso.SHA256SUM) |
+| [diffos-13.7.0-ppc64el-standard.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-ppc64el-standard.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-ppc64el-standard.iso.SHA256SUM) |
+| [diffos-13.7.0-riscv64-gnome.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-riscv64-gnome.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-riscv64-gnome.iso.SHA256SUM) |
+| [diffos-13.7.0-riscv64-standard.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-riscv64-standard.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-riscv64-standard.iso.SHA256SUM) |
+
+Download and verify an image like this:
+
+```
+wget https://www.diffos.org/live/diffos-13.7.0.SHA256SUM
+wget https://www.diffos.org/live/diffos-13.7.0.SHA256SUM.asc
+gpg --verify diffos-13.7.0.SHA256SUM.asc
+wget https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-gnome.iso
+grep diffos-13.7.0-amd64-gnome.iso diffos-13.7.0.SHA256SUM | sha256sum -c
+```
+
+Write image to a USB drive for installation on physical hardware:
+
+```
+dd if=diffos-13.7.0-amd64-gnome.iso of=/dev/sdX # replace sdX with USB drive
+```
+
+Run and install in a virtual machine, installing to a disk image:
+
+```
+dd if=/dev/zero of=hda.raw count=20 bs=1G conv=sparse
+kvm -m 12G -hda hda.raw -cdrom diffos-X.Y.Z-amd64-gnome.iso
+```
+
+Review the [Debian CD FAQ](https://www.debian.org/CD/faq/) and the
+[Debian GNU/Linux Installation
+Guide](https://www.debian.org/releases/stable/installmanual) for more
+help.
+
 
 ## Container Images
 
-See [DiffOS Container
-Images](https://gitlab.com/debdistutils/diffos/container) for variants
-and current status.
+The [DiffOS Container Images](https://codeberg.org/DiffOS/container/)
+project build and publish DiffOS Container Images, for orchestration
+of containers using tools like docker or podman.
 
 Example usage for amd64, arm64, ppc64el and riscv64:
 
 ```
-podman run -it registry.gitlab.com/debdistutils/diffos/container:trixie
+podman run -it --rm registry.gitlab.com/debdistutils/diffos/container:trixie
 ```
 
-
 Multi-arch (amd64, arm64, trixie/bookworm ppc64el, trixie riscv64)
-variants:
+container URLs:
 
 | Container URL                                                           |
 | ----------------------------------------------------------------------- |
@@ -148,41 +207,17 @@ variants:
 | registry.gitlab.com/debdistutils/diffos/container:bullseye              |
 | registry.gitlab.com/debdistutils/diffos/container:bullseye-slim         |
 
-Arch-specific non-slim variants:
-
-| Container URL                                                           |
-| ----------------------------------------------------------------------- |
-| registry.gitlab.com/debdistutils/diffos/container:trixie-amd64          |
-| registry.gitlab.com/debdistutils/diffos/container:trixie-arm64          |
-| registry.gitlab.com/debdistutils/diffos/container:trixie-riscv64        |
-| registry.gitlab.com/debdistutils/diffos/container:trixie-ppc64el        |
-| registry.gitlab.com/debdistutils/diffos/container:bookworm-amd64        |
-| registry.gitlab.com/debdistutils/diffos/container:bookworm-arm64        |
-| registry.gitlab.com/debdistutils/diffos/container:bookworm-ppc64el      |
-| registry.gitlab.com/debdistutils/diffos/container:bullseye-amd64        |
-| registry.gitlab.com/debdistutils/diffos/container:bullseye-arm64        |
-
-Arch-specific slim variants:
-
-| Container URL                                                           |
-| ----------------------------------------------------------------------- |
-| registry.gitlab.com/debdistutils/diffos/container:trixie-slim-amd64     |
-| registry.gitlab.com/debdistutils/diffos/container:trixie-slim-arm64     |
-| registry.gitlab.com/debdistutils/diffos/container:trixie-slim-riscv64   |
-| registry.gitlab.com/debdistutils/diffos/container:trixie-slim-ppc64el   |
-| registry.gitlab.com/debdistutils/diffos/container:bookworm-slim-amd64   |
-| registry.gitlab.com/debdistutils/diffos/container:bookworm-slim-arm64   |
-| registry.gitlab.com/debdistutils/diffos/container:bookworm-slim-ppc64el |
-| registry.gitlab.com/debdistutils/diffos/container:bullseye-slim-amd64   |
-| registry.gitlab.com/debdistutils/diffos/container:bullseye-slim-arm64   |
-
 ## Cloud Images
 
-The [DiffOS Cloud
-Images](https://gitlab.com/debdistutils/diffos/cloud) project create
-and publish the cloud images.  See the [package
-registry](https://gitlab.com/debdistutils/diffos/cloud/-/packages) to
-download release images, which includes the following variants:
+The [DiffOS Cloud Images](https://codeberg.org/DiffOS/cloud) project
+build and publish QCOW2 cloud images with `cloud-init`, for virtual
+machine orchestration via [libvirt](https://libvirt.org/) or on cloud
+providers.
+
+See the [package
+registry](https://gitlab.com/debdistutils/diffos/cloud/-/packages) for
+release images, which includes weekly builds of the following
+variants:
 
 - diffos-13-generic-amd64.qcow2
 - diffos-13-generic-arm64.qcow2
@@ -194,13 +229,22 @@ download release images, which includes the following variants:
 - diffos-11-generic-amd64.qcow2
 - diffos-11-generic-arm64.qcow2
 
+Usage example:
+
+```
+wget https://gitlab.com/api/v4/projects/74458072/packages/generic/cloud-images/20260921/diffos-13-generic-amd64.qcow2
+virt-customize -a diffos-13-generic-amd64.qcow2 --root-password password:MYPASSWD
+virt-install --name diffos --os-variant linux2024 --memory 8192 --disk diffos-13-generic-amd64.qcow2 --import
+virsh destroy diffos
+virsh undefine diffos
+```
+
 ## Support and Bug Reports
 
-Issues can be filed in the [DiffOS issue
-tracker](https://gitlab.com/groups/debdistutils/diffos/-/issues).
-
-If you are aware that your issue is related to a specific component,
-please file the issue with the relevant issue tracker.
+Issues can be filed in the catch-all [DiffOS issue
+tracker](https://codeberg.org/DiffOS/issues/issues).  If you are aware
+that your issue is related to a specific component, please file the
+issue with the relevant issue tracker instead.
 
 ## Licensing
 
