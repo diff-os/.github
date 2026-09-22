@@ -16,7 +16,12 @@ DiffOS is the Debian Increment For Freedom Operating System.
   and become a recognized [Free GNU/Linux
   distribution](https://www.gnu.org/distros/free-distros.html).
 
-- Uses [Debian GNU/Linux](https://www.debian.org/) as upstream.
+- Uses [Debian GNU/Linux](https://www.debian.org/) as upstream.  We
+  remove artifacts that are not complying with with the [Debian Free
+  Software Guidelines
+  (DFSG)](https://www.debian.org/social_contract.en.html#guidelines),
+  such as Debian non-free, contrib and non-free-firmware and we
+  produce our own installer images without non-DFSG blobs.
 
 - Support for all architectures supported by Debian.
 
@@ -26,7 +31,7 @@ DiffOS is the Debian Increment For Freedom Operating System.
 
 - Provide documentation and issue tracker.
 
-- Keep changes to a minimal, in particular:
+- Keep changes to a minimum, in particular:
 
   - Upstream-first policy to prefer that any changes are made in
     Debian, and only if that fails they are considered for DiffOS.
@@ -60,65 +65,9 @@ DiffOS is the Debian Increment For Freedom Operating System.
   [Codeberg.org](https://codeberg.org/) or self-hosted
   [Forgejo](https://forgejo.org/).
 
-- Maintained by Humans with no AI/LLM contributions - inspired by [THE
+- Maintained by Humans and no AI/LLM contributions - inspired by [THE
   HUMAN MANIFESTO FOR THE AGE OF ARTIFICIAL
   INTELLIGENCE](https://thehumanmanifesto.org/).
-
-## Current Status
-
-The [DiffOS archive](https://gitlab.com/debdistutils/diffos/archive)
-project holds the package archive, including scripts to merge packages
-from Debian, and is considered stable.  Currently we support trixie,
-bookworm and bullseye.  Archives are published at
-[https://deb.diffos.org/diffos/](https://deb.diffos.org/diffos/) and
-[http://security.diffos.org/diffos-security/](http://security.diffos.org/diffos-security/)
-following the same naming pattern as Debian.  Instead of `bookworm`,
-`trixie`, or `trixie-security`, DiffOS uses the suites
-`diffos-bookworm`, `diffos-trixie`, and `diffos-trixie-security` and
-so on.  Only the `main` component is available.  For example, the
-`InRelease` file for DiffOS trixie is published at
-[https://deb.diffos.org/diffos/dists/diffos-trixie/InRelease](https://deb.diffos.org/diffos/dists/diffos-trixie/InRelease)
-for example.
-
-DiffOS [containers](https://codeberg.org/DiffOS/container) exists for
-(applicable) combinations of trixie, bookworm and bullseye for amd64,
-arm64, ppc64el and riscv64, including `*-slim` variants.
-
-DiffOS [cloud images](https://codeberg.org/DiffOS/cloud) exists for
-bookworm and trixie exists for amd64, arm64, ppc64el and riscv64
-flavor, for the `generic` variant.
-
-DiffOS [live images](https://codeberg.org/DiffOS/cloud) exists for
-trixie and the amd64, arm64, ppc64el and riscv64 architectures.
-
-Packages for DiffOS are developed using one project per package,
-available under the [packages/
-sub-group](https://gitlab.com/debdistutils/diffos/packages).  Each
-package has a CI/CD pipeline building binaries.  Resulting binaries
-are merged manually into the
-[archive](https://gitlab.com/debdistutils/diffos/archive).
-
-Lists of [differences between Debian and
-DiffOS](https://debdistutils.gitlab.io/debdistdiff/diffos-vs-debian/)
-are continously monitored and summarized by
-[debdistdiff](https://gitlab.com/debdistutils/debdistdiff).
-
-Diffoscope comparisons of artifacts are planned.
-
-Reviewing packages for branding and freedom concerns is likely to be a
-perpetual task.  Inspiration and co-operation with
-[Trisquel](https://trisquel.info/), [Genuen](https://www.genuen.org/),
-[PureOS](https://pureos.net/), [Guix](https://guix.gnu.org/) and other
-libre distributions will help here.
-
-Automating repository import, merge and generation in CI/CD is
-planned, currently this is performaned manually.
-
-Migrating runners, package and container registry to Forgejo
-codeberg.com variant is planned.
-
-The main [www.diffos.org](https://www.diffos.org/) website has been
-public since 2026-09-04.
 
 ## Live Images
 
@@ -245,6 +194,62 @@ Issues can be filed in the catch-all [DiffOS issue
 tracker](https://codeberg.org/DiffOS/issues/issues).  If you are aware
 that your issue is related to a specific component, please file the
 issue with the relevant issue tracker instead.
+
+## Current Status
+
+The [DiffOS archive](https://gitlab.com/debdistutils/diffos/archive)
+project holds the package archive, including scripts to merge packages
+from Debian, and is considered stable.  Currently we support trixie,
+bookworm and bullseye.  Archives are published at
+[https://deb.diffos.org/diffos/](https://deb.diffos.org/diffos/) and
+[http://security.diffos.org/diffos-security/](http://security.diffos.org/diffos-security/)
+following the same naming pattern as Debian.  Instead of `bookworm`,
+`trixie`, or `trixie-security`, DiffOS uses the suites
+`diffos-bookworm`, `diffos-trixie`, and `diffos-trixie-security` and
+so on.  Only the `main` component is available.  The `InRelease` file
+for DiffOS trixie is published at
+[https://deb.diffos.org/diffos/dists/diffos-trixie/InRelease](https://deb.diffos.org/diffos/dists/diffos-trixie/InRelease)
+for example.
+
+DiffOS [containers](https://codeberg.org/DiffOS/container) exists for
+(applicable) combinations of trixie, bookworm and bullseye for amd64,
+arm64, ppc64el and riscv64, including `*-slim` variants.
+
+DiffOS [cloud images](https://codeberg.org/DiffOS/cloud) exists for
+bookworm and trixie exists for amd64, arm64, ppc64el and riscv64
+flavor, for the `generic` variant.
+
+DiffOS [live images](https://codeberg.org/DiffOS/cloud) exists for
+trixie and the amd64, arm64, ppc64el and riscv64 architectures.
+
+Packages for DiffOS are developed using one project per package,
+available under the [packages/
+sub-group](https://gitlab.com/debdistutils/diffos/packages).  Each
+package has a CI/CD pipeline building binaries.  Resulting binaries
+are merged manually into the
+[archive](https://gitlab.com/debdistutils/diffos/archive).
+
+Lists of [differences between Debian and
+DiffOS](https://debdistutils.gitlab.io/debdistdiff/diffos-vs-debian/)
+are continously monitored and summarized by
+[debdistdiff](https://gitlab.com/debdistutils/debdistdiff).
+
+Diffoscope comparisons of artifacts are planned.
+
+Reviewing packages for branding and freedom concerns is likely to be a
+perpetual task.  Inspiration and co-operation with
+[Trisquel](https://trisquel.info/), [Genuen](https://www.genuen.org/),
+[PureOS](https://pureos.net/), [Guix](https://guix.gnu.org/) and other
+libre distributions will help here.
+
+Automating repository import, merge and generation in CI/CD is
+planned, currently this is performaned manually.
+
+Migrating runners, package and container registry to Forgejo
+codeberg.com variant is planned.
+
+The main [www.diffos.org](https://www.diffos.org/) website has been
+public since 2026-09-04.
 
 ## Licensing
 
