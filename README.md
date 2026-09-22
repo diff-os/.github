@@ -195,6 +195,9 @@ tracker](https://codeberg.org/DiffOS/issues/issues).  If you are aware
 that your issue is related to a specific component, please file the
 issue with the relevant issue tracker instead.
 
+Feel free to join our [#DiffOS matrix chat
+room](https://matrix.to/#/#diffos:matrix.org).
+
 ## Current Status
 
 The [DiffOS archive](https://gitlab.com/debdistutils/diffos/archive)
