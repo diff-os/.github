@@ -274,3 +274,15 @@ of the License, or (at your option) any later version.
 See the file [COPYING](COPYING) or
 [https://www.gnu.org/licenses/agpl-3.0.en.html](https://www.gnu.org/licenses/agpl-3.0.en.html)
 for license text.
+
+## GPG key
+
+The GPG keys used to sign artifacts (e.g., ISO images and apt archive)
+is the following key which can be downloaded here:
+[https://josefsson.org/key-20190320.txt](https://josefsson.org/key-20190320.txt)
+
+```
+pub   ed25519 2019-03-20 [SC] [expires: 2027-05-24]
+      B1D2BD1375BECB784CF4F8C4D73CF638C53C06BE
+uid           [ultimate] Simon Josefsson <simon@josefsson.org>
+```
