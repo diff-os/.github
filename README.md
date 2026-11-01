@@ -103,11 +103,24 @@ page, with quick links in the following table.
 | [diffos-13.7.0-riscv64-gnome.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-riscv64-gnome.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-riscv64-gnome.iso.SHA256SUM) |
 | [diffos-13.7.0-riscv64-standard.iso](https://www.diffos.org/live/13.7.0/diffos-13.7.0-riscv64-standard.iso) | [SHA256](https://www.diffos.org/live/13.7.0/diffos-13.7.0-riscv64-standard.iso.SHA256SUM) |
 
-Download and verify an image like this:
+Download and verify an image like this, confirming a successful
+signature verification against key fingerprint below in the `gpg
+--verify` output, and a successful `OK` output from the final
+`sha256sum` command.
 
 ```
 wget https://www.diffos.org/live/diffos-13.7.0.SHA256SUM
 wget https://www.diffos.org/live/diffos-13.7.0.SHA256SUM.asc
+wget -O- https://josefsson.org/key-20190320.txt | gpg --import
+# pub   ed25519 2019-03-20 [SC] [expires: 2027-05-24]
+#       B1D2BD1375BECB784CF4F8C4D73CF638C53C06BE
+# uid           [ultimate] Simon Josefsson <simon@josefsson.org>
+# sub   cv25519 2019-03-20 [E] [expires: 2027-05-24]
+#       A9EC8F4D7F1E50ED3DEF49A902923D7EE76EBD60
+# sub   ed25519 2019-03-20 [A] [expires: 2027-05-24]
+#       CA7E37164342DF3133DF349780260EE8A9B92B2B
+# sub   ed25519 2019-03-20 [S] [expires: 2027-05-24]
+#       A3CC9C870B9D310ABAD4CF2F51722B08FE4745A2
 gpg --verify diffos-13.7.0.SHA256SUM.asc
 wget https://www.diffos.org/live/13.7.0/diffos-13.7.0-amd64-gnome.iso
 grep diffos-13.7.0-amd64-gnome.iso diffos-13.7.0.SHA256SUM | sha256sum -c
