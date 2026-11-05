@@ -20,3 +20,8 @@ jobs:
           server: codeberg.page
           token: ${{ forge.token }}
           source: _site/
+      - uses: https://codeberg.org/git-pages/action@v2
+        with:
+          site: https://${{ forge.repository_owner }}.codeberg.page/
+          token: ${{ forge.token }}
+          source: _site/
