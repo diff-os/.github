@@ -298,4 +298,10 @@ is the following key which can be downloaded here:
 pub   ed25519 2019-03-20 [SC] [expires: 2027-05-24]
       B1D2BD1375BECB784CF4F8C4D73CF638C53C06BE
 uid           [ultimate] Simon Josefsson <simon@josefsson.org>
+sub   cv25519 2019-03-20 [E] [expires: 2027-05-24]
+      A9EC8F4D7F1E50ED3DEF49A902923D7EE76EBD60
+sub   ed25519 2019-03-20 [A] [expires: 2027-05-24]
+      CA7E37164342DF3133DF349780260EE8A9B92B2B
+sub   ed25519 2019-03-20 [S] [expires: 2027-05-24]
+      A3CC9C870B9D310ABAD4CF2F51722B08FE4745A2
 ```
