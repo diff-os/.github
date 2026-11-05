@@ -69,6 +69,11 @@ DiffOS is the Debian Increment For Freedom Operating System.
   HUMAN MANIFESTO FOR THE AGE OF ARTIFICIAL
   INTELLIGENCE](https://thehumanmanifesto.org/).
 
+## News
+
+- 2026-09-04 First public [soft-launch of the project](https://blog.josefsson.org/2026/09/04/soft-launching-the-diffos-project/).
+- 2026-09-21 Live images 13.7.0 released.
+
 ## Live Images
 
 The [DiffOS Live](https://codeberg.org/DiffOS/live) images allows you
