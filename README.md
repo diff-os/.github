@@ -71,7 +71,7 @@ DiffOS is the Debian Increment For Freedom Operating System.
 
 ## News
 
-- 2026-09-04 First public [soft-launch of the project](https://blog.josefsson.org/2026/09/04/soft-launching-the-diffos-project/).
+- 2026-09-04 First [soft-launch of the project](https://blog.josefsson.org/2026/09/04/soft-launching-the-diffos-project/) and [www.diffos.org](https://www.diffos.org/) went public.
 - 2026-09-21 Live images 13.7.0 released.
 
 ## Live Images
@@ -268,9 +268,6 @@ planned, currently this is performaned manually.
 
 Migrating runners, package and container registry to Forgejo
 codeberg.com variant is planned.
-
-The main [www.diffos.org](https://www.diffos.org/) website has been
-public since 2026-09-04.
 
 ## Licensing
 
