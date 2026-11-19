@@ -71,6 +71,13 @@ DiffOS is the Debian Increment For Freedom Operating System.
 
 ## News
 
+- 2026-11-19 Updated `diffos-archive-keyring`  released, with updated archive signing key that expired yesterday.  To upgrade an existing installation use:
+```
+wget https://deb.diffos.org/diffos/pool/trixie/d/diffos-archive-keyring/diffos-archive-keyring_2026.11.19_all.deb
+echo 'b2b3000d49898c09c5e99a8654322035c33d75d1cfbd6c0a01aec7d5b65622dc  diffos-archive-keyring_2026.11.19_all.deb' | sha256sum -c
+# scp diffos-archive-keyring_2026.11.19_all.deb yourhost:
+dpkg -i diffos-archive-keyring_2026.11.19_all.deb
+```
 - 2026-11-05 Live images 13.7.1 released, with updated [apt security fix](https://lists.debian.org/debian-security-announce/2026/msg00526.html).
 - 2026-09-21 Live images 13.7.0 released.
 - 2026-09-04 First [soft-launch of the project](https://blog.josefsson.org/2026/09/04/soft-launching-the-diffos-project/) and [www.diffos.org](https://www.diffos.org/) went public.
