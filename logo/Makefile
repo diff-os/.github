@@ -9,5 +9,5 @@ diffos-logo-400x400.png:
 		convert diffos-logo-400x400.xcf diffos-logo-400x400.png
 
 welcome.png:
-	env SOURCE_DATE_EPOCH=0 \
+	-env SOURCE_DATE_EPOCH=0 \
 		convert -crop '457x300+40+0' splash.svg welcome.png
