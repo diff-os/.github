@@ -2,6 +2,15 @@
 /live/diffos-13.7.0.SHA256SUM https://gitlab.com/-/project/74605792/uploads/b3aca50f9b42f55a848511914273ca42/diffos-13.7.0.SHA256SUM 302
 /live/diffos-13.7.0.SHA256SUM.asc https://gitlab.com/-/project/74605792/uploads/2533faff82be0265d70f3016447c3969/diffos-13.7.0.SHA256SUM.asc 302
 /live/13.7.0/*  https://gitlab.com/debdistutils/diffos/live/-/releases/13.7.0/downloads/:splat  302
+
 /live/diffos-13.7.1.SHA256SUM https://gitlab.com/-/project/74605792/uploads/8be90e69180225cdfa6f679ba4be8f1c/diffos-13.7.1.SHA256SUM 302
 /live/diffos-13.7.1.SHA256SUM.asc https://gitlab.com/-/project/74605792/uploads/ffb555382da317c290688be24797f8b6/diffos-13.7.1.SHA256SUM.asc 302
 /live/13.7.1/*  https://gitlab.com/debdistutils/diffos/live/-/releases/13.7.1/downloads/:splat  302
+
+/live/diffos-13.7.2.SHA256SUM https://gitlab.com/-/project/74605792/uploads/927693fc3fafc7873cf52c7e57a18071/diffos-13.7.2.SHA256SUM 302
+/live/diffos-13.7.2.SHA256SUM.asc https://gitlab.com/-/project/74605792/uploads/be7e28bcae069b86738983c80f8dd9f7/diffos-13.7.2.SHA256SUM.asc 302
+/live/13.7.2/*  https://gitlab.com/debdistutils/diffos/live/-/releases/13.7.2/downloads/:splat  302
+
+/live/diffos-13.8.0.SHA256SUM https://gitlab.com/-/project/74605792/uploads/1da2996795fc75258b702fc76da58b9c/diffos-13.8.0.SHA256SUM 302
+/live/diffos-13.8.0.SHA256SUM.asc https://gitlab.com/-/project/74605792/uploads/1db82822a9d53c19bdaf5dba044f0305/diffos-13.8.0.SHA256SUM.asc 302
+/live/13.8.0/*  https://gitlab.com/debdistutils/diffos/live/-/releases/13.8.0/downloads/:splat  302

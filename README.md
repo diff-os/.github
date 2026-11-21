@@ -71,6 +71,7 @@ DiffOS is the Debian Increment For Freedom Operating System.
 
 ## News
 
+- 2026-11-21 Live images 13.8.0 released.  Container images updated.  Cloud images pending waiting until Debian cloud images are updated.
 - 2026-11-19 Live images 13.7.2 released with updated `diffos-archive-keyring` package, fixing yesterdays archive key expiration.  Container and cloud images updated.  To upgrade an existing installation use:
 ```
 wget https://deb.diffos.org/diffos/pool/trixie/d/diffos-archive-keyring/diffos-archive-keyring_2026.11.19_all.deb
@@ -93,28 +94,28 @@ page, with quick links in the following table.
 
 | Live Image Filename | Checksum |
 | ------------------- | -------- |
-| [diffos-13.7.2-amd64-cinnamon.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-cinnamon.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-cinnamon.iso.SHA256SUM) |
-| [diffos-13.7.2-amd64-gnome.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-gnome.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-gnome.iso.SHA256SUM) |
-| [diffos-13.7.2-amd64-kde.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-kde.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-kde.iso.SHA256SUM) |
-| [diffos-13.7.2-amd64-lxde.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-lxde.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-lxde.iso.SHA256SUM) |
-| [diffos-13.7.2-amd64-lxqt.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-lxqt.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-lxqt.iso.SHA256SUM) |
-| [diffos-13.7.2-amd64-mate.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-mate.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-mate.iso.SHA256SUM) |
-| [diffos-13.7.2-amd64-xfce.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-xfce.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-xfce.iso.SHA256SUM) |
-| [diffos-13.7.2-amd64-slim.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-slim.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-slim.iso.SHA256SUM) |
-| [diffos-13.7.2-amd64-standard.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-standard.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-standard.iso.SHA256SUM) |
-| [diffos-13.7.2-arm64-cinnamon.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-cinnamon.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-cinnamon.iso.SHA256SUM) |
-| [diffos-13.7.2-arm64-gnome.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-gnome.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-gnome.iso.SHA256SUM) |
-| [diffos-13.7.2-arm64-kde.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-kde.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-kde.iso.SHA256SUM) |
-| [diffos-13.7.2-arm64-lxde.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-lxde.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-lxde.iso.SHA256SUM) |
-| [diffos-13.7.2-arm64-lxqt.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-lxqt.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-lxqt.iso.SHA256SUM) |
-| [diffos-13.7.2-arm64-mate.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-mate.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-mate.iso.SHA256SUM) |
-| [diffos-13.7.2-arm64-xfce.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-xfce.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-xfce.iso.SHA256SUM) |
-| [diffos-13.7.2-arm64-slim.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-slim.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-slim.iso.SHA256SUM) |
-| [diffos-13.7.2-arm64-standard.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-standard.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-arm64-standard.iso.SHA256SUM) |
-| [diffos-13.7.2-ppc64el-gnome.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-ppc64el-gnome.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-ppc64el-gnome.iso.SHA256SUM) |
-| [diffos-13.7.2-ppc64el-standard.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-ppc64el-standard.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-ppc64el-standard.iso.SHA256SUM) |
-| [diffos-13.7.2-riscv64-gnome.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-riscv64-gnome.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-riscv64-gnome.iso.SHA256SUM) |
-| [diffos-13.7.2-riscv64-standard.iso](https://www.diffos.org/live/13.7.2/diffos-13.7.2-riscv64-standard.iso) | [SHA256](https://www.diffos.org/live/13.7.2/diffos-13.7.2-riscv64-standard.iso.SHA256SUM) |
+| [diffos-13.8.0-amd64-cinnamon.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-cinnamon.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-cinnamon.iso.SHA256SUM) |
+| [diffos-13.8.0-amd64-gnome.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-gnome.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-gnome.iso.SHA256SUM) |
+| [diffos-13.8.0-amd64-kde.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-kde.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-kde.iso.SHA256SUM) |
+| [diffos-13.8.0-amd64-lxde.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-lxde.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-lxde.iso.SHA256SUM) |
+| [diffos-13.8.0-amd64-lxqt.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-lxqt.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-lxqt.iso.SHA256SUM) |
+| [diffos-13.8.0-amd64-mate.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-mate.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-mate.iso.SHA256SUM) |
+| [diffos-13.8.0-amd64-xfce.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-xfce.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-xfce.iso.SHA256SUM) |
+| [diffos-13.8.0-amd64-slim.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-slim.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-slim.iso.SHA256SUM) |
+| [diffos-13.8.0-amd64-standard.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-standard.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-standard.iso.SHA256SUM) |
+| [diffos-13.8.0-arm64-cinnamon.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-cinnamon.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-cinnamon.iso.SHA256SUM) |
+| [diffos-13.8.0-arm64-gnome.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-gnome.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-gnome.iso.SHA256SUM) |
+| [diffos-13.8.0-arm64-kde.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-kde.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-kde.iso.SHA256SUM) |
+| [diffos-13.8.0-arm64-lxde.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-lxde.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-lxde.iso.SHA256SUM) |
+| [diffos-13.8.0-arm64-lxqt.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-lxqt.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-lxqt.iso.SHA256SUM) |
+| [diffos-13.8.0-arm64-mate.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-mate.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-mate.iso.SHA256SUM) |
+| [diffos-13.8.0-arm64-xfce.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-xfce.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-xfce.iso.SHA256SUM) |
+| [diffos-13.8.0-arm64-slim.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-slim.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-slim.iso.SHA256SUM) |
+| [diffos-13.8.0-arm64-standard.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-standard.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-arm64-standard.iso.SHA256SUM) |
+| [diffos-13.8.0-ppc64el-gnome.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-ppc64el-gnome.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-ppc64el-gnome.iso.SHA256SUM) |
+| [diffos-13.8.0-ppc64el-standard.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-ppc64el-standard.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-ppc64el-standard.iso.SHA256SUM) |
+| [diffos-13.8.0-riscv64-gnome.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-riscv64-gnome.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-riscv64-gnome.iso.SHA256SUM) |
+| [diffos-13.8.0-riscv64-standard.iso](https://www.diffos.org/live/13.8.0/diffos-13.8.0-riscv64-standard.iso) | [SHA256](https://www.diffos.org/live/13.8.0/diffos-13.8.0-riscv64-standard.iso.SHA256SUM) |
 
 Download and verify an image like this, confirming a successful
 signature verification against key fingerprint below in the `gpg
@@ -122,8 +123,8 @@ signature verification against key fingerprint below in the `gpg
 `sha256sum` command.
 
 ```
-wget https://www.diffos.org/live/diffos-13.7.2.SHA256SUM
-wget https://www.diffos.org/live/diffos-13.7.2.SHA256SUM.asc
+wget https://www.diffos.org/live/diffos-13.8.0.SHA256SUM
+wget https://www.diffos.org/live/diffos-13.8.0.SHA256SUM.asc
 wget -O- https://josefsson.org/key-20190320.txt | gpg --import
 # pub   ed25519 2019-03-20 [SC] [expires: 2027-05-24]
 #       B1D2BD1375BECB784CF4F8C4D73CF638C53C06BE
@@ -134,15 +135,15 @@ wget -O- https://josefsson.org/key-20190320.txt | gpg --import
 #       CA7E37164342DF3133DF349780260EE8A9B92B2B
 # sub   ed25519 2019-03-20 [S] [expires: 2027-05-24]
 #       A3CC9C870B9D310ABAD4CF2F51722B08FE4745A2
-gpg --verify diffos-13.7.2.SHA256SUM.asc
-wget https://www.diffos.org/live/13.7.2/diffos-13.7.2-amd64-gnome.iso
-grep diffos-13.7.2-amd64-gnome.iso diffos-13.7.2.SHA256SUM | sha256sum -c
+gpg --verify diffos-13.8.0.SHA256SUM.asc
+wget https://www.diffos.org/live/13.8.0/diffos-13.8.0-amd64-gnome.iso
+grep diffos-13.8.0-amd64-gnome.iso diffos-13.8.0.SHA256SUM | sha256sum -c
 ```
 
 Write image to a USB drive for installation on physical hardware:
 
 ```
-dd if=diffos-13.7.2-amd64-gnome.iso of=/dev/sdX # replace sdX with USB drive
+dd if=diffos-13.8.0-amd64-gnome.iso of=/dev/sdX # replace sdX with USB drive
 ```
 
 Run and install in a virtual machine, installing to a disk image:
