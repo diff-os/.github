@@ -71,6 +71,7 @@ DiffOS is the Debian Increment For Freedom Operating System.
 
 ## News
 
+- 2026-11-23 Cloud images for 13.8.0 available, based on Debian's official 2026-11-23 cloud image.
 - 2026-11-21 Live images 13.8.0 released.  Container images updated.  Cloud images pending waiting until Debian cloud images are updated.
 - 2026-11-19 Live images 13.7.2 released with updated `diffos-archive-keyring` package, fixing yesterdays archive key expiration.  Container and cloud images updated.  To upgrade an existing installation use:
 ```
