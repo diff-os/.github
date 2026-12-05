@@ -1,4 +1,7 @@
 # https://docs.codeberg.org/codeberg-pages/advanced-usage/#redirects
+
+/diffos-install.sh https://codeberg.org/DiffOS/shell-installer/raw/branch/main/diffos-install.sh 302
+
 /live/diffos-13.7.0.SHA256SUM https://gitlab.com/-/project/74605792/uploads/b3aca50f9b42f55a848511914273ca42/diffos-13.7.0.SHA256SUM 302
 /live/diffos-13.7.0.SHA256SUM.asc https://gitlab.com/-/project/74605792/uploads/2533faff82be0265d70f3016447c3969/diffos-13.7.0.SHA256SUM.asc 302
 /live/13.7.0/*  https://gitlab.com/debdistutils/diffos/live/-/releases/13.7.0/downloads/:splat  302
